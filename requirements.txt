@@ -1,0 +1,7 @@
+Flask
+mss
+opencv-python
+Pillow
+numpy
+pyautogui
+pywin32
